@@ -1,0 +1,32 @@
+{
+  "name": "l8_nodebase-",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+  "build": "dotenv -e .env.production -- node index.js",
+  "start": "dotenv -e .env.development -- node index.js",
+  "deploy": "dotenv -e .env.domain -- node index.js",
+  "dev": "nodemon index.js"
+},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/cvetocek564-pixel/L8_NodeBase-.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/cvetocek564-pixel/L8_NodeBase-/issues"
+  },
+  "homepage": "https://github.com/cvetocek564-pixel/L8_NodeBase-#readme",
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "dotenv": "^18.0.10"
+  },
+  "devDependencies": {
+    "dotenv-cli": "^11.1.0",
+    "nodemon": "^3.1.14"
+  }
+}
